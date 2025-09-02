@@ -1,0 +1,12 @@
+.idea/
+node_modules/
+
+*.sw[ponm]
+gh-pages
+build
+
+yarn-error.log
+npm-debug.log
+
+# Ignore some tmp resource
+*.blend1

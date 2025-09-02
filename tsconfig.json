@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "experimentalDecorators": true,
+    "outDir": "./dist/",
+    "sourceMap": false, // false to improve build performance
+    "noImplicitAny": true,
+    "module": "commonjs",
+    "target": "es5",
+    "jsx": "react",
+    "lib": [ "es2015", "dom" ],
+    "types" : [
+
+    ]
+  },
+  "include": [
+    "./src/**/*"
+  ]
+}

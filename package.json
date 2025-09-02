@@ -1,0 +1,149 @@
+{
+  "name": "aframe-react-demo",
+  "version": "0.1.0",
+  "homepage": "https://luatnd.github.io/aframe-react-demo/",
+  "description": "Demo (can use as boilerplate) for building virtual reality experiences with A-Frame and React with exist example and resolve some react and aframe production issue.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luatnd/aframe-react-demo.git"
+  },
+  "keywords": [
+    "aframe",
+    "react",
+    "vr",
+    "a-frame",
+    "mozvr",
+    "reactvr",
+    "aframe-react",
+    "webvr",
+    "typescript",
+    "redux"
+  ],
+  "author": "Luatnd <neo.mxn0@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "build": "node scripts/build.js",
+    "test": "node scripts/test.js --env=jsdom",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
+    "publish": "npm run predeploy && npm run deploy"
+  },
+  "dependencies": {
+    "@gladeye/aframe-preloader-component": "^1.0.2",
+    "@types/react": "^15.6.4",
+    "@types/redux-actions": "1.2.7",
+    "@types/three": "^0.84.19",
+    "aframe": "^0.6.1",
+    "aframe-always-fullscreen-component": "^1.0.0",
+    "aframe-animation-component": "^3.2.5",
+    "aframe-extras": "^3.8.6",
+    "aframe-href-component": "^0.5.1",
+    "aframe-html-shader": "^0.2.0",
+    "aframe-layout-component": "^4.2.0",
+    "aframe-obj-loader-component": "^0.2.0",
+    "aframe-particle-system-component": "^1.0.8",
+    "aframe-react": "^4.0.x",
+    "aframe-react-assets": "file:modules/aframe-react-assets",
+    "aframe-ui-widgets": "^1.0.2",
+    "autoprefixer": "6.7.2",
+    "awesome-typescript-loader": "^3.2.2",
+    "babel-core": "6.22.1",
+    "babel-eslint": "7.1.1",
+    "babel-jest": "18.0.0",
+    "babel-loader": "6.2.10",
+    "babel-plugin-transform-decorators-legacy": "^1.3.4",
+    "babel-polyfill": "^6.3.14",
+    "babel-preset-react-app": "^2.2.0",
+    "babel-runtime": "^6.20.0",
+    "case-sensitive-paths-webpack-plugin": "1.1.4",
+    "chalk": "1.1.3",
+    "classnames": "^2.2.5",
+    "connect-history-api-fallback": "1.3.0",
+    "copy-webpack-plugin": "^4.0.1",
+    "cross-spawn": "4.0.2",
+    "css-loader": "0.26.1",
+    "detect-port": "1.1.0",
+    "dotenv": "^4.0.0",
+    "dts-gen": "^0.5.6",
+    "eslint": "3.16.1",
+    "eslint-config-react-app": "^0.6.2",
+    "eslint-loader": "1.6.0",
+    "eslint-plugin-flowtype": "2.21.0",
+    "eslint-plugin-import": "2.0.1",
+    "eslint-plugin-jsx-a11y": "4.0.0",
+    "eslint-plugin-react": "6.4.1",
+    "extract-text-webpack-plugin": "1.0.1",
+    "file-loader": "0.10.0",
+    "fs-extra": "0.30.0",
+    "gh-pages": "^0.12.0",
+    "global": "^4.3.2",
+    "html-webpack-plugin": "2.24.0",
+    "http-proxy-middleware": "0.17.3",
+    "jest": "18.1.0",
+    "json-loader": "0.5.4",
+    "localforage": "^1.5.0",
+    "lodash": "^4.17.4",
+    "material-ui": "next",
+    "material-ui-icons": "1.0.0-alpha.19",
+    "moment": "^2.18.1",
+    "object-assign": "4.1.1",
+    "postcss-loader": "1.2.2",
+    "promise": "7.1.1",
+    "prop-types": "^15.5.10",
+    "react": "^15.4.1",
+    "react-dev-utils": "^0.5.2",
+    "react-dom": "^15.4.1",
+    "react-redux": "^5.0.5",
+    "react-redux-i18n": "^1.9.0",
+    "reduce-reducers": "^0.1.2",
+    "redux": "^3.7.2",
+    "redux-actions": "^2.2.1",
+    "redux-persist": "^4.8.3",
+    "redux-persist-transform-filter": "^0.0.15",
+    "redux-promise": "^0.5.3",
+    "redux-thunk": "^2.2.0",
+    "source-map-loader": "^0.2.1",
+    "style-loader": "0.13.1",
+    "three": "^0.86.0",
+    "typescript": "^2.4.2",
+    "url-loader": "0.5.7",
+    "webpack": "1.14.0",
+    "webpack-dev-server": "1.16.2",
+    "webpack-manifest-plugin": "1.1.0",
+    "whatwg-fetch": "2.0.2"
+  },
+  "devDependencies": {},
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx}"
+    ],
+    "setupFiles": [
+      "<rootDir>/config/polyfills.js"
+    ],
+    "testPathIgnorePatterns": [
+      "<rootDir>[/\\\\](build|docs|node_modules|scripts)[/\\\\]"
+    ],
+    "testEnvironment": "node",
+    "testURL": "http://localhost",
+    "transform": {
+      "^.+\\.(js|jsx)$": "<rootDir>/node_modules/babel-jest",
+      "^.+\\.css$": "<rootDir>/config/jest/cssTransform.js",
+      "^(?!.*\\.(js|jsx|css|json)$)": "<rootDir>/config/jest/fileTransform.js"
+    },
+    "transformIgnorePatterns": [
+      "[/\\\\]node_modules[/\\\\].+\\.(js|jsx)$"
+    ],
+    "moduleNameMapper": {
+      "^react-native$": "react-native-web"
+    }
+  },
+  "babel": {
+    "presets": [
+      "react-app"
+    ]
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  }
+}
